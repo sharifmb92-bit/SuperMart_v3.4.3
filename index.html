@@ -23,31 +23,20 @@
         body.noche { --fondo: #2c1e16; --tarjeta: #5d4037; --texto: #f5f5f5; }
 
         html { width: 100%; max-width: 100%; min-height: 100vh; min-height: 100dvh; box-sizing: border-box; overflow-x: hidden; overflow-x: clip; }
-        body { width: 100%; max-width: 100%; font-family: sans-serif; background: var(--fondo); margin: 0; min-height: 100vh; min-height: 100dvh; box-sizing: border-box; padding-left: env(safe-area-inset-left, 0px); padding-right: env(safe-area-inset-right, 0px); padding-bottom: calc(270px + env(safe-area-inset-bottom, 0px)); color: white; transition: 0.3s; position: relative; }
+        body { width: 100%; max-width: 100%; font-family: sans-serif; background: var(--fondo); margin: 0; min-height: 100vh; min-height: 100dvh; box-sizing: border-box; padding-bottom: calc(260px + env(safe-area-inset-bottom, 0px)); color: white; transition: 0.3s; position: relative; }
         
-        .header { width: 100%; max-width: 100%; box-sizing: border-box; background: var(--tarjeta); padding: 10px 12px; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 10px rgba(0,0,0,0.3); color: var(--texto); }
-        .controles-extra { width: 100%; max-width: 100%; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 5px; margin-bottom: 8px; padding-right: 2px; }
-        .grupo-bar-izq, .grupo-bar-der { display: flex; align-items: center; gap: 3px; flex-shrink: 0; }
-        .btn-mini { background: rgba(0,0,0,0.1); border: none; padding: 7px 8px; border-radius: 8px; font-weight: bold; font-size: 13px; color: var(--texto); cursor: pointer; flex-shrink: 0; box-sizing: border-box; }
-        .btn-cart-top { max-width: 104px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; display: inline-flex; align-items: center; gap: 4px; }
-        .btn-ajustes-top { margin-right: 2px; }
+        .header { background: var(--tarjeta); padding: 10px; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 10px rgba(0,0,0,0.3); color: var(--texto); }
+        .controles-extra { display: flex; justify-content: space-between; align-items: center; gap: 4px; margin-bottom: 8px; }
+        .btn-mini { background: rgba(0,0,0,0.1); border: none; padding: 7px 9px; border-radius: 8px; font-weight: bold; font-size: 13px; color: var(--texto); cursor: pointer; }
 
         /* Selector desplegable compacto de Supermercados y botón Tarjeta en barra superior */
-        .grupo-super-bar { display: flex; align-items: center; gap: 3px; min-width: 0; flex: 0 1 auto; }
-        .select-super-compacto { background: rgba(0,0,0,0.1); border: 1px solid rgba(0,0,0,0.15); padding: 7px 4px; border-radius: 8px; font-weight: bold; font-size: 12px; color: var(--texto); cursor: pointer; width: auto; min-width: 0; max-width: 78px; text-overflow: ellipsis; white-space: nowrap; overflow: hidden; outline: none; transition: 0.2s; box-sizing: border-box; }
+        .grupo-super-bar { display: flex; align-items: center; gap: 3px; }
+        .select-super-compacto { background: rgba(0,0,0,0.1); border: 1px solid rgba(0,0,0,0.15); padding: 7px 5px; border-radius: 8px; font-weight: bold; font-size: 12px; color: var(--texto); cursor: pointer; max-width: 94px; text-overflow: ellipsis; white-space: nowrap; overflow: hidden; outline: none; transition: 0.2s; }
         .select-super-compacto.active { background: var(--azul); color: #ffffff; border-color: var(--azul); }
         .select-super-compacto option { background: #ffffff; color: #333333; font-weight: bold; }
 
-        .btn-tarjeta-bar { background: rgba(0,0,0,0.1); border: 1px solid rgba(0,0,0,0.15); padding: 7px 7px; border-radius: 8px; font-weight: bold; font-size: 13px; color: var(--texto); cursor: pointer; transition: 0.2s; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .btn-tarjeta-bar { background: rgba(0,0,0,0.1); border: 1px solid rgba(0,0,0,0.15); padding: 7px 8px; border-radius: 8px; font-weight: bold; font-size: 13px; color: var(--texto); cursor: pointer; transition: 0.2s; display: inline-flex; align-items: center; justify-content: center; }
         .btn-tarjeta-bar.tiene-tarjeta { background: var(--verde); color: #ffffff; border-color: var(--verde); }
-
-        @media (max-width: 390px) {
-            .header { padding: 9px 10px; }
-            .btn-mini { padding: 6px 6px; font-size: 12px; }
-            .select-super-compacto { max-width: 66px; font-size: 11px; padding: 6px 3px; }
-            .btn-tarjeta-bar { padding: 6px 6px; font-size: 12px; }
-            .btn-cart-top { max-width: 86px; }
-        }
 
         .buscador-caja { margin-bottom: 8px; position: relative; }
         .buscador-input { width: 100%; padding: 12px 14px; border-radius: 10px; border: 2px solid rgba(0,0,0,0.2); box-sizing: border-box; font-size: 16px; font-weight: bold; color: #000; }
@@ -85,8 +74,8 @@
         .boton span { font-weight: bold; font-size: var(--fuente-btn); text-align: center; line-height: 1.1; word-break: break-word; }
         .boton .subtotal-tag { font-size: var(--fuente-btn); font-weight: bold; color: var(--azul); margin-top: 5px; background: rgba(255,255,255,0.7); padding: 2px 8px; border-radius: 10px; display: inline-block; max-width: 85%; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
-        .historial { background: rgba(0,0,0,0.24); margin: 12px 10px 24px 10px; padding: 14px 12px; border-radius: 12px; font-size: 14px; cursor: pointer; transition: 0.2s; position: relative; z-index: 20; border: 1px solid rgba(255,255,255,0.14); user-select: none; -webkit-tap-highlight-color: transparent; }
-        .historial:active { background: rgba(0,0,0,0.38); transform: scale(0.99); }
+        .historial { background: rgba(0,0,0,0.2); margin: 10px; padding: 12px; border-radius: 10px; font-size: 14px; cursor: pointer; transition: 0.2s; }
+        .historial:active { background: rgba(0,0,0,0.35); }
 
         .panel-fijo { position: fixed; bottom: 0; left: 0; right: 0; background: #2D3436; padding: 12px calc(12px + env(safe-area-inset-right, 0px)) calc(12px + env(safe-area-inset-bottom, 0px)) calc(12px + env(safe-area-inset-left, 0px)); border-top: 3px solid var(--tarjeta); z-index: 200; }
         .fila-ajuste { display: flex; justify-content: space-around; align-items: center; max-width: 1200px; margin: 0 auto; }
@@ -115,12 +104,13 @@
         .carro-cat-grupo.grupo-completado { background: rgba(39, 174, 96, 0.14); border: 1px solid rgba(39, 174, 96, 0.45); opacity: 0.85; }
         .carro-cat-titulo { font-size: 12px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px; color: var(--azul); border-bottom: 1px solid rgba(44, 94, 138, 0.25); padding-bottom: 4px; margin-bottom: 6px; display: flex; justify-content: space-between; align-items: center; }
         .carro-cat-grupo.grupo-completado .carro-cat-titulo { color: var(--verde); border-bottom-color: rgba(39, 174, 96, 0.35); }
-        .item-carro { display: flex; justify-content: space-between; align-items: center; padding: 6px 0; border-bottom: 1px solid rgba(0,0,0,0.06); transition: 0.2s; }
+        .item-carro { display: flex; justify-content: space-between; align-items: center; padding: 6px 0; border-bottom: 1px solid rgba(0,0,0,0.06); transition: 0.2s; gap: 6px; }
         .item-carro:last-child { border-bottom: none; }
         .item-carro.completado { background: rgba(39, 174, 96, 0.15); border-left: 4px solid var(--verde); padding-left: 6px; border-radius: 6px; }
         .item-carro.completado strong { text-decoration: line-through; color: var(--gris); }
         .btn-check-carro { background: rgba(0,0,0,0.1); border: none; padding: 6px 10px; border-radius: 8px; cursor: pointer; font-size: 15px; margin-right: 8px; font-weight: bold; }
         .btn-check-carro.activo { background: var(--verde); color: white; }
+        .btn-qty-carro { background: rgba(0,0,0,0.12); border: none; width: 24px; height: 24px; border-radius: 6px; font-weight: bold; font-size: 14px; color: var(--texto); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
 
         /* Etiquetas sutiles en frecuentes */
         .badge-en-carro { display: inline-block; font-size: 11px; font-weight: normal; text-transform: lowercase; background: rgba(39, 174, 96, 0.2); color: var(--verde); border: 1px solid rgba(39, 174, 96, 0.4); padding: 1px 6px; border-radius: 6px; margin-right: 5px; vertical-align: middle; }
@@ -176,7 +166,7 @@
 
         /* Adaptación fluida en modo horizontal (móviles tumbados y tablets) */
         @media (orientation: landscape) {
-            body { padding-left: env(safe-area-inset-left, 0px); padding-right: env(safe-area-inset-right, 0px); padding-bottom: calc(150px + env(safe-area-inset-bottom, 0px)); }
+            body { padding-left: env(safe-area-inset-left, 0px); padding-right: env(safe-area-inset-right, 0px); padding-bottom: calc(140px + env(safe-area-inset-bottom, 0px)); }
             .pantalla { grid-template-columns: repeat(4, 1fr) !important; gap: 10px; }
             .titulo-zona-seccion { grid-column: span 4 !important; }
             .modal-contenido { max-width: 540px; max-height: 88vh; }
@@ -186,7 +176,7 @@
 
         @media (orientation: landscape) and (max-height: 540px) {
             .header { padding: 6px 10px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
-            .controles-extra { width: auto; margin-bottom: 0; flex: 0 0 auto; gap: 4px; }
+            .controles-extra { margin-bottom: 0; flex: 0 0 auto; gap: 4px; }
             .btn-mini { padding: 5px 8px; font-size: 12px; }
             .select-super-compacto { padding: 5px 6px; font-size: 11px; max-width: 110px; }
             .btn-tarjeta-bar { padding: 5px 7px; font-size: 12px; }
@@ -211,7 +201,6 @@
             .modal-contenido { max-width: 500px; }
             .titulo-zona-seccion { grid-column: span 4; }
             .select-super-compacto { max-width: 145px; font-size: 13px; }
-            .btn-cart-top { max-width: none; }
         }
     </style>
 </head>
@@ -224,7 +213,7 @@
 
 <div class="header">
     <div class="controles-extra">
-        <div class="grupo-bar-izq">
+        <div style="display:flex; align-items:center; gap:3px;">
             <button class="btn-mini" onclick="ajustarLetra(1)">T+</button>
             <button class="btn-mini" onclick="ajustarLetra(-1)">T-</button>
             <button class="btn-mini" onclick="toggleModoNoche()"><i class="fas fa-moon"></i></button>
@@ -234,10 +223,10 @@
             <select id="select-super-filtro" class="select-super-compacto" onchange="seleccionarSuperFiltro(this.value)" title="Supermercado"></select>
             <button id="btn-tarjeta-header" class="btn-tarjeta-bar" onclick="abrirTarjetasFidelizacion()" title="Tarjeta Cliente / Puntos">💳</button>
         </div>
-        <div class="grupo-bar-der">
+        <div style="display:flex; align-items:center; gap:4px;">
             <button class="btn-mini" style="background:var(--azul); color:white;" onclick="abrirModal('modal-calc')"><i class="fas fa-calculator"></i></button>
-            <button class="btn-mini btn-cart-top" onclick="abrirModal('modal-desglose')"><i class="fas fa-shopping-basket"></i> <span data-i18n="btn_cart">Carro</span></button>
-            <button class="btn-mini btn-ajustes-top" onclick="abrirModal('modal-ajustes')" title="Ajustes"><i class="fas fa-gear"></i></button>
+            <button class="btn-mini" onclick="abrirModal('modal-desglose')"><i class="fas fa-shopping-basket"></i> <span data-i18n="btn_cart">Carro</span></button>
+            <button class="btn-mini" onclick="abrirModal('modal-ajustes')"><i class="fas fa-gear"></i></button>
         </div>
     </div>
     
@@ -324,7 +313,7 @@
     </div>
 </div>
 
-<div class="historial" id="hist-list" role="button" tabindex="0" onclick="abrirModal('modal-historial')"><b>Última Compra:</b> Cargando...</div>
+<div class="historial" id="hist-list" onclick="abrirModal('modal-historial')"><b>Última Compra:</b> Cargando...</div>
 
 <button class="btn-escaner-flotante" onclick="abrirModalEscaner()" title="Escanear Ticket de Compra">
     🧾
@@ -569,8 +558,8 @@
         <p style="margin:0 0 8px 0; font-size:13px; font-weight:bold;" data-i18n="add_product_sub">📝 Apuntar Producto (Puedes guardar a 0.00€ para lista):</p>
         <div class="form-nuevo-producto">
             <div class="inputs-linea">
-                <input type="text" id="nuevo-nombre" placeholder="Nombre (ej. Abrillantador)" data-i18n-ph="name_ph">
-                <input type="number" id="nuevo-precio" placeholder="Precio € (0 si no sabes)" data-i18n-ph="price_ph" step="0.01">
+                <input type="text" id="nuevo-nombre" placeholder="Nombre (ej. Abrillantador)" data-i18n-ph="name_ph" onkeydown="if(event.key==='Enter') guardarNuevoEnLista()">
+                <input type="number" id="nuevo-precio" placeholder="Precio € (0 si no sabes)" data-i18n-ph="price_ph" step="0.01" onkeydown="if(event.key==='Enter') guardarNuevoEnLista()">
             </div>
             <div class="inputs-linea">
                 <select id="nuevo-super" style="width:100%; background:white; color:#333; font-weight:bold;"></select>
@@ -613,8 +602,9 @@
             <button class="btn-mini" onclick="cerrarModal('modal-desglose')">✕</button>
         </div>
         <div id="lista-carro"></div>
-        <div style="margin-top:15px; border-top:1px solid rgba(0,0,0,0.1); padding-top:10px;">
+        <div style="margin-top:15px; border-top:1px solid rgba(0,0,0,0.1); padding-top:10px; display:flex; flex-direction:column; gap:8px;">
             <button class="btn-mini" style="background:#25D366; color:white; width:100%; padding:10px; font-weight:bold; font-size:14px;" onclick="compartirListaActivaWhatsApp()"><i class="fab fa-whatsapp"></i> <span data-i18n="btn_share_cart">Compartir Lista por WhatsApp</span></button>
+            <button class="btn-mini" style="background:rgba(192, 57, 43, 0.15); color:var(--rojo); border:1px solid rgba(192, 57, 43, 0.4); width:100%; padding:9px; font-weight:bold; font-size:13px;" onclick="vaciarCarroCompleto()"><i class="fas fa-trash-can"></i> <span data-i18n="btn_empty_cart">Vaciar Carro</span></button>
         </div>
     </div>
 </div>
@@ -643,7 +633,7 @@
             <p style="margin:0 0 6px 0; font-size:13px; font-weight:bold;" data-i18n="supers_manage_title">🏪 Mis Supermercados, Tarjetas y GPS (Máx. 5):</p>
             <div id="lista-supers-ajustes"></div>
             <div style="display:flex; gap:6px; margin-top:8px;">
-                <input type="text" id="input-nuevo-super" placeholder="Ej. Mercadona, Lidl, Carrefour..." data-i18n-ph="super_name_ph" style="flex:1; padding:8px; border-radius:8px; border:1px solid #ccc; font-size:13px;">
+                <input type="text" id="input-nuevo-super" placeholder="Ej. Mercadona, Lidl, Carrefour..." data-i18n-ph="super_name_ph" style="flex:1; padding:8px; border-radius:8px; border:1px solid #ccc; font-size:13px;" onkeydown="if(event.key==='Enter') agregarSupermercado()">
                 <button class="btn-mini" style="background:var(--verde); color:white;" onclick="agregarSupermercado()"><i class="fas fa-plus"></i> <span data-i18n="btn_add_short">Añadir</span></button>
             </div>
         </div>
@@ -922,13 +912,7 @@
     };
 
     const mapaOcrLang = {
-        es: 'spa',
-        en: 'eng',
-        fr: 'fra',
-        it: 'ita',
-        de: 'deu',
-        pt: 'por',
-        ca: 'cat'
+        es: 'spa', en: 'eng', fr: 'fra', it: 'ita', de: 'deu', pt: 'por', ca: 'cat'
     };
 
     const diccionarioSmartCategorias = {
@@ -1152,7 +1136,7 @@
             frequents_sub: "⚡ Productos Frecuentes (🏠 En casa | 📂 Mover):", add_product_sub: "📝 Apuntar Producto (Puedes guardar a 0.00€ para lista):",
             name_ph: "Nombre (ej. Abrillantador)", price_ph: "Precio € (0 si no sabes)", btn_save_list: "Guardar en Lista",
             edit_prod_title: "✏️ Editar Producto", edit_prod_name: "Nombre del producto:", edit_prod_price: "Precio (€):", edit_prod_cat: "Categoría:", edit_prod_super: "Supermercado asignado:", btn_save: "Guardar",
-            cart_title: "🛒 Productos en el Carro", btn_share_cart: "Compartir Lista por WhatsApp", hist_title: "📜 Historial de Compras",
+            cart_title: "🛒 Productos en el Carro", btn_share_cart: "Compartir Lista por WhatsApp", btn_empty_cart: "Vaciar Carro", hist_title: "📜 Historial de Compras",
             settings_title: "⚙️ Configuración", supers_manage_title: "🏪 Mis Supermercados, Tarjetas y GPS (Máx. 5):", super_name_ph: "Ej. Mercadona, Lidl, Carrefour...", btn_add_short: "Añadir",
             lang_select_label: "🌐 Idioma de la Aplicación:", budget_limit_label: "Límite de Presupuesto (€):",
             btn_save_limit: "Guardar Límite", btn_buy_coffee: "☕ Invítame a un café", btn_view_hist: "📜 Ver Historial de Compras Guardadas",
@@ -1170,7 +1154,7 @@
             ocr_analyzing: "Analizando...", ocr_no_prices: "No se reconocieron precios claros en esta foto.", ocr_read_error: "Error al leer imagen, intenta enfocar mejor",
             last_purchase_lbl: "Última compra", tap_view_list: "Toca para ver la lista", no_recent_purchases: "Sin compras recientes guardadas.",
             month_spent_lbl: "Gasto acumulado este mes", cart_empty_msg: "El carro está vacío.", no_saved_history: "No hay compras guardadas en el historial.",
-            btn_reorder: "Volver a comprar", saved_history_toast: "¡Compra guardada en historial!",
+            btn_reorder: "Volver a comprar", saved_history_toast: "¡Compra guardada en historial!", remaining_lbl: "Quedan", exceeded_lbl: "Excedido",
             prod_apples: "Manzanas", prod_bananas: "Plátanos", prod_tomatoes: "Tomates", prod_lettuce: "Lechuga",
             prod_chicken_breast: "Pechuga Pollo", prod_minced_meat: "Carne Picada", prod_detergent: "Detergente",
             prod_floor_cleaner: "Fregasuelos", prod_pack_milk: "Pack Leche 6L", prod_liter_milk: "Litro Leche",
@@ -1213,7 +1197,7 @@
             frequents_sub: "⚡ Frequent Items (🏠 At home | 📂 Move):", add_product_sub: "📝 Add Item (Save at €0.00 for list):",
             name_ph: "Name (e.g. Rinse aid)", price_ph: "Price € (0 if unknown)", btn_save_list: "Save to List",
             edit_prod_title: "✏️ Edit Product", edit_prod_name: "Product name:", edit_prod_price: "Price (€):", edit_prod_cat: "Category:", edit_prod_super: "Assigned supermarket:", btn_save: "Save",
-            cart_title: "🛒 Cart Items", btn_share_cart: "Share List via WhatsApp", hist_title: "📜 Shopping History",
+            cart_title: "🛒 Cart Items", btn_share_cart: "Share List via WhatsApp", btn_empty_cart: "Empty Cart", hist_title: "📜 Shopping History",
             settings_title: "⚙️ Settings", supers_manage_title: "🏪 My Supermarkets, Cards & GPS (Max 5):", super_name_ph: "e.g. Mercadona, Lidl, Aldi...", btn_add_short: "Add",
             lang_select_label: "🌐 App Language:", budget_limit_label: "Budget Limit (€):",
             btn_save_limit: "Save Limit", btn_buy_coffee: "☕ Buy me a coffee", btn_view_hist: "📜 View Saved History",
@@ -1231,7 +1215,7 @@
             ocr_analyzing: "Scanning...", ocr_no_prices: "No clear prices recognized in this photo.", ocr_read_error: "Image read error, try focusing better",
             last_purchase_lbl: "Last purchase", tap_view_list: "Tap to view list", no_recent_purchases: "No recent saved purchases.",
             month_spent_lbl: "Total spent this month", cart_empty_msg: "Cart is empty.", no_saved_history: "No saved purchases in history.",
-            btn_reorder: "Reorder", saved_history_toast: "Purchase saved to history!",
+            btn_reorder: "Reorder", saved_history_toast: "Purchase saved to history!", remaining_lbl: "Left", exceeded_lbl: "Over",
             prod_apples: "Apples", prod_bananas: "Bananas", prod_tomatoes: "Tomatoes", prod_lettuce: "Lettuce",
             prod_chicken_breast: "Chicken Breast", prod_minced_meat: "Minced Meat", prod_detergent: "Laundry Detergent",
             prod_floor_cleaner: "Floor Cleaner", prod_pack_milk: "Milk Pack 6L", prod_liter_milk: "Liter Milk",
@@ -1268,7 +1252,7 @@
             calc_title: "🧮 Calculatrice", calc_use: "📋 Utiliser", offer_title: "⚖️ Calculateur d'offre:", price_label: "Prix:", grams_label: "Grammes:", units_label: "Qté:",
             frequents_sub: "⚡ Produits fréquents (🏠 À la maison | 📂 Déplacer) :", add_product_sub: "📝 Ajouter produit (0.00€ pour la liste) :", name_ph: "Nom (ex. Liquide rinçage)", price_ph: "Prix € (0 si inconnu)", btn_save_list: "Enregistrer",
             edit_prod_title: "✏️ Modifier", edit_prod_name: "Nom:", edit_prod_price: "Prix (€):", edit_prod_cat: "Catégorie:", edit_prod_super: "Supermarché:", btn_save: "Sauver",
-            cart_title: "🛒 Produits dans le panier", btn_share_cart: "Partager sur WhatsApp", hist_title: "📜 Historique", settings_title: "⚙️ Paramètres",
+            cart_title: "🛒 Produits dans le panier", btn_share_cart: "Partager sur WhatsApp", btn_empty_cart: "Vider le Panier", hist_title: "📜 Historique", settings_title: "⚙️ Paramètres",
             supers_manage_title: "🏪 Mes Supermarchés, Cartes & GPS (Max 5):", super_name_ph: "Ex. Carrefour, Lidl...", btn_add_short: "Ajouter",
             lang_select_label: "🌐 Langue de l'application:", budget_limit_label: "Limite de budget (€):", btn_save_limit: "Enregistrer la limite", btn_buy_coffee: "☕ Offrez-moi un café", btn_view_hist: "📜 Voir l'historique", danger_zone: "⚠️ ZONE DE DANGER", btn_clear_hist: "Effacer l'historique", switch_aisles_label: "🛒 Trier par rayons:", sync_title: "📱 Synchronisation mobile:", btn_copy_key: "Copier clé", btn_link_device: "Lier appareil", btn_unlink_device: "Délier appareil",
             link_modal_desc: "Collez la clé (usr_...) de l'appareil principal.", btn_link_now: "Lier",
@@ -1283,7 +1267,7 @@
             ocr_analyzing: "Analyse...", ocr_no_prices: "Aucun prix clair détecté sur cette photo.", ocr_read_error: "Erreur de lecture de l'image",
             last_purchase_lbl: "Dernier achat", tap_view_list: "Toucher pour voir la liste", no_recent_purchases: "Aucun achat récent enregistré.",
             month_spent_lbl: "Dépenses cumulées ce mois", cart_empty_msg: "Le panier est vide.", no_saved_history: "Aucun achat enregistré dans l'historique.",
-            btn_reorder: "Commander à nouveau", saved_history_toast: "Achat enregistré dans l'historique !",
+            btn_reorder: "Commander à nouveau", saved_history_toast: "Achat enregistré dans l'historique !", remaining_lbl: "Reste", exceeded_lbl: "Dépassé",
             prod_apples: "Pommes", prod_bananas: "Bananes", prod_tomatoes: "Tomates", prod_lettuce: "Laitue",
             prod_chicken_breast: "Blanc de Poulet", prod_minced_meat: "Viande Hachée", prod_detergent: "Lessive",
             prod_floor_cleaner: "Nettoyant Sol", prod_pack_milk: "Pack de Lait 6L", prod_liter_milk: "Litre de Lait",
@@ -1319,7 +1303,7 @@
             calc_title: "🧮 Calcolatrice", calc_use: "📋 Usa", offer_title: "⚖️ Calcolatore Offerta:", price_label: "Prezzo:", grams_label: "Grammi:", units_label: "Qtà:",
             frequents_sub: "⚡ Prodotti Frequenti (🏠 In casa | 📂 Sposta):", add_product_sub: "📝 Aggiungi Prodotto (0.00€ per la lista):", name_ph: "Nome (es. Brillantante)", price_ph: "Prezzo € (0 se non sai)", btn_save_list: "Salva in Lista",
             edit_prod_title: "✏️ Modifica", edit_prod_name: "Nome:", edit_prod_price: "Prezzo (€):", edit_prod_cat: "Categoria:", edit_prod_super: "Supermercato:", btn_save: "Salva",
-            cart_title: "🛒 Prodotti nel Carrello", btn_share_cart: "Condividi su WhatsApp", hist_title: "📜 Cronologia", settings_title: "⚙️ Impostazioni",
+            cart_title: "🛒 Prodotti nel Carrello", btn_share_cart: "Condividi su WhatsApp", btn_empty_cart: "Svuota Carrello", hist_title: "📜 Cronologia", settings_title: "⚙️ Impostazioni",
             supers_manage_title: "🏪 I Miei Supermercati, Carte & GPS (Max 5):", super_name_ph: "Es. Conad, Lidl...", btn_add_short: "Aggiungi",
             lang_select_label: "🌐 Lingua dell'App:", budget_limit_label: "Limite Budget (€):", btn_save_limit: "Salva Limite", btn_buy_coffee: "☕ Offrimi un caffè", btn_view_hist: "📜 Vedi Cronologia", danger_zone: "⚠️ ZONA PERICOLO", btn_clear_hist: "Cancella Cronologia", switch_aisles_label: "🛒 Ordina per Corsie:", sync_title: "📱 Sincronizzazione:", btn_copy_key: "Copia Chiave", btn_link_device: "Collega Dispositivo", btn_unlink_device: "Scollega Dispositivo",
             link_modal_desc: "Incolla la chiave (usr_...) del dispositivo principale.", btn_link_now: "Collega",
@@ -1334,7 +1318,7 @@
             ocr_analyzing: "Analisi...", ocr_no_prices: "Nessun prezzo chiaro rilevato in questa foto.", ocr_read_error: "Errore di lettura immagine",
             last_purchase_lbl: "Ultimo acquisto", tap_view_list: "Tocca per vedere la lista", no_recent_purchases: "Nessun acquisto recente salvato.",
             month_spent_lbl: "Spesa accumulata questo mese", cart_empty_msg: "Il carrello è vuoto.", no_saved_history: "Nessun acquisto salvato nella cronologia.",
-            btn_reorder: "Acquista di nuovo", saved_history_toast: "Acquisto salvato nella cronologia!",
+            btn_reorder: "Acquista di nuovo", saved_history_toast: "Acquisto salvato nella cronologia!", remaining_lbl: "Restano", exceeded_lbl: "Superato",
             prod_apples: "Mele", prod_bananas: "Banane", prod_tomatoes: "Pomodori", prod_lettuce: "Lattuga",
             prod_chicken_breast: "Petto di Pollo", prod_minced_meat: "Carne Macinata", prod_detergent: "Detersivo",
             prod_floor_cleaner: "Lavapavimenti", prod_pack_milk: "Confezione Latte 6L", prod_liter_milk: "Litro di Latte",
@@ -1370,7 +1354,7 @@
             calc_title: "🧮 Rechner", calc_use: "📋 Nutzen", offer_title: "⚖️ Angebotsrechner:", price_label: "Preis:", grams_label: "Gramm:", units_label: "Menge:",
             frequents_sub: "⚡ Häufige Produkte (🏠 Zu Hause | 📂 Verschieben):", add_product_sub: "📝 Produkt hinzufügen (0.00€ für Liste):", name_ph: "Name (z. B. Klarspüler)", price_ph: "Preis € (0 falls unbekannt)", btn_save_list: "Speichern",
             edit_prod_title: "✏️ Bearbeiten", edit_prod_name: "Name:", edit_prod_price: "Preis (€):", edit_prod_cat: "Kategorie:", edit_prod_super: "Supermarkt:", btn_save: "Speichern",
-            cart_title: "🛒 Artikel im Warenkorb", btn_share_cart: "Auf WhatsApp teilen", hist_title: "📜 Verlauf", settings_title: "⚙️ Einstellungen",
+            cart_title: "🛒 Artikel im Warenkorb", btn_share_cart: "Auf WhatsApp teilen", btn_empty_cart: "Warenkorb leeren", hist_title: "📜 Verlauf", settings_title: "⚙️ Einstellungen",
             supers_manage_title: "🏪 Meine Supermärkte, Karten & GPS (Max. 5):", super_name_ph: "z.B. Lidl, Aldi, Rewe...", btn_add_short: "Hinzufügen",
             lang_select_label: "🌐 App-Sprache:", budget_limit_label: "Budgetlimit (€):", btn_save_limit: "Limit Speichern", btn_buy_coffee: "☕ Kaufe mir einen Kaffee", btn_view_hist: "📜 Verlauf Anzeigen", danger_zone: "⚠️ GEFAHRENZONE", btn_clear_hist: "Verlauf Löschen", switch_aisles_label: "🛒 Nach Gängen sortieren:", sync_title: "📱 Synchronisation:", btn_copy_key: "Schlüssel kopieren", btn_link_device: "Gerät verknüpfen", btn_unlink_device: "Gerät trennen",
             link_modal_desc: "Füge den Schlüssel (usr_...) des Hauptgeräts ein.", btn_link_now: "Verknüpfen",
@@ -1385,7 +1369,7 @@
             ocr_analyzing: "Analysiere...", ocr_no_prices: "Keine klaren Preise auf diesem Foto erkannt.", ocr_read_error: "Fehler beim Lesen des Bildes",
             last_purchase_lbl: "Letzter Einkauf", tap_view_list: "Tippen für Liste", no_recent_purchases: "Keine gespeicherten Einkäufe.",
             month_spent_lbl: "Ausgaben diesen Monat", cart_empty_msg: "Der Warenkorb ist leer.", no_saved_history: "Keine gespeicherten Einkäufe im Verlauf.",
-            btn_reorder: "Erneut kaufen", saved_history_toast: "Einkauf im Verlauf gespeichert!",
+            btn_reorder: "Erneut kaufen", saved_history_toast: "Einkauf im Verlauf gespeichert!", remaining_lbl: "Übrig", exceeded_lbl: "Überzogen",
             prod_apples: "Äpfel", prod_bananas: "Bananen", prod_tomatoes: "Tomaten", prod_lettuce: "Salat",
             prod_chicken_breast: "Hähnchenbrust", prod_minced_meat: "Hackfleisch", prod_detergent: "Waschmittel",
             prod_floor_cleaner: "Bodenreiniger", prod_pack_milk: "Milch 6L Pack", prod_liter_milk: "Liter Milch",
@@ -1421,7 +1405,7 @@
             calc_title: "🧮 Calculadora", calc_use: "📋 Usar", offer_title: "⚖️ Calculadora de Oferta:", price_label: "Preço:", grams_label: "Gramas:", units_label: "Qtd:",
             frequents_sub: "⚡ Produtos Frequentes (🏠 Em casa | 📂 Mover):", add_product_sub: "📝 Adicionar Produto (0.00€ para lista):", name_ph: "Nome (ex. Abrilhantador)", price_ph: "Preço € (0 se não souber)", btn_save_list: "Guardar na Lista",
             edit_prod_title: "✏️ Editar", edit_prod_name: "Nome:", edit_prod_price: "Preço (€):", edit_prod_cat: "Categoria:", edit_prod_super: "Supermercado:", btn_save: "Guardar",
-            cart_title: "🛒 Produtos no Carrinho", btn_share_cart: "Partilhar no WhatsApp", hist_title: "📜 Histórico", settings_title: "⚙️ Configurações",
+            cart_title: "🛒 Produtos no Carrinho", btn_share_cart: "Partilhar no WhatsApp", btn_empty_cart: "Esvaziar Carrinho", hist_title: "📜 Histórico", settings_title: "⚙️ Configurações",
             supers_manage_title: "🏪 Meus Supermercados, Cartões & GPS (Máx. 5):", super_name_ph: "Ex. Continente, Lidl...", btn_add_short: "Adicionar",
             lang_select_label: "🌐 Idioma da Aplicação:", budget_limit_label: "Limite de Orçamento (€):", btn_save_limit: "Guardar Limite", btn_buy_coffee: "☕ Pague-me um café", btn_view_hist: "📜 Ver Histórico", danger_zone: "⚠️ ZONA DE PERIGO", btn_clear_hist: "Limpar Histórico Completo", switch_aisles_label: "🛒 Ordenar por Corredores:", sync_title: "📱 Sincronização:", btn_copy_key: "Copiar Chave", btn_link_device: "Vincular Dispositivo", btn_unlink_device: "Desvincular Dispositivo",
             link_modal_desc: "Cole a chave (usr_...) do dispositivo principal.", btn_link_now: "Vincular",
@@ -1436,7 +1420,7 @@
             ocr_analyzing: "A analisar...", ocr_no_prices: "Não foram reconhecidos preços claros nesta foto.", ocr_read_error: "Erro ao ler imagem",
             last_purchase_lbl: "Última compra", tap_view_list: "Toque para ver a lista", no_recent_purchases: "Sem compras recentes guardadas.",
             month_spent_lbl: "Gasto acumulado este mês", cart_empty_msg: "O carrinho está vazio.", no_saved_history: "Sem compras guardadas no histórico.",
-            btn_reorder: "Voltar a comprar", saved_history_toast: "Compra guardada no histórico!",
+            btn_reorder: "Voltar a comprar", saved_history_toast: "Compra guardada no histórico!", remaining_lbl: "Restam", exceeded_lbl: "Excedido",
             prod_apples: "Maçãs", prod_bananas: "Bananas", prod_tomatoes: "Tomates", prod_lettuce: "Alface",
             prod_chicken_breast: "Peito de Frango", prod_minced_meat: "Carne Picada", prod_detergent: "Detergente",
             prod_floor_cleaner: "Detergente de Chão", prod_pack_milk: "Pack de Leite 6L", prod_liter_milk: "Litro de Leite",
@@ -1472,7 +1456,7 @@
             calc_title: "🧮 Calculadora", calc_use: "📋 Usar", offer_title: "⚖️ Calculador d'Oferta:", price_label: "Preu:", grams_label: "Grams:", units_label: "Uts:",
             frequents_sub: "⚡ Productes Freqüents (🏠 A casa | 📂 Moure):", add_product_sub: "📝 Apuntar Producte (0.00€ per a la llista):", name_ph: "Nom (ex. Abrillantador)", price_ph: "Preu € (0 si no ho saps)", btn_save_list: "Guardar a la Llista",
             edit_prod_title: "✏️ Editar", edit_prod_name: "Nom:", edit_prod_price: "Preu (€):", edit_prod_cat: "Categoria:", edit_prod_super: "Supermercat:", btn_save: "Guardar",
-            cart_title: "🛒 Productes a la Cistella", btn_share_cart: "Compartir per WhatsApp", hist_title: "📜 Historial de Compres", settings_title: "⚙️ Configuració",
+            cart_title: "🛒 Productes a la Cistella", btn_share_cart: "Compartir per WhatsApp", btn_empty_cart: "Buidar Cistella", hist_title: "📜 Historial de Compres", settings_title: "⚙️ Configuració",
             supers_manage_title: "🏪 Els Meus Supermercats, Targetes i GPS (Màx. 5):", super_name_ph: "Ex. Mercadona, Lidl...", btn_add_short: "Afegir",
             lang_select_label: "🌐 Idioma de l'Aplicació:", budget_limit_label: "Límit de Pressupost (€):", btn_save_limit: "Guardar Límit", btn_buy_coffee: "☕ Convida'm a un cafè", btn_view_hist: "📜 Veure Historial Guardat", danger_zone: "⚠️ ZONA DE PERILL", btn_clear_hist: "Esborrar Historial Complet", switch_aisles_label: "🛒 Ordenar per Passadissos:", sync_title: "📱 Sincronització Dispositius:", btn_copy_key: "Copiar Clau", btn_link_device: "Vincular Mòbil", btn_unlink_device: "Desvincular Dispositivo",
             link_modal_desc: "Enganxa la clau (usr_...) del dispositiu principal.", btn_link_now: "Vincular",
@@ -1487,7 +1471,7 @@
             ocr_analyzing: "Analitzant...", ocr_no_prices: "No s'han reconegut preus clars en aquesta foto.", ocr_read_error: "Error en llegir la imatge",
             last_purchase_lbl: "Última compra", tap_view_list: "Toca per veure la llista", no_recent_purchases: "Sense compres recents guardades.",
             month_spent_lbl: "Despesa acumulada aquest mes", cart_empty_msg: "La cistella és buida.", no_saved_history: "No hi ha compres guardades a l'historial.",
-            btn_reorder: "Tornar a comprar", saved_history_toast: "Compra guardada a l'historial!",
+            btn_reorder: "Tornar a comprar", saved_history_toast: "Compra guardada a l'historial!", remaining_lbl: "Queden", exceeded_lbl: "Excedit",
             prod_apples: "Pomes", prod_bananas: "Plàtans", prod_tomatoes: "Tomàquets", prod_lettuce: "Enciam",
             prod_chicken_breast: "Pit de Pollastre", prod_minced_meat: "Carn Picada", prod_detergent: "Detergent",
             prod_floor_cleaner: "Fregaterres", prod_pack_milk: "Pack Llet 6L", prod_liter_milk: "Llitre Llet",
@@ -1616,7 +1600,6 @@
     };
 
     function obtenerIdProductoBase(prod) {
-        if (!prod) return null;
         if (prod.id_prod) return prod.id_prod;
         if (prod.nombre) {
             return mapaNombresBaseProductos[prod.nombre.toLowerCase().trim()] || null;
@@ -1625,18 +1608,18 @@
     }
 
     function obtenerNombreProducto(prod) {
-        if (!prod) return '';
         const idDetectado = obtenerIdProductoBase(prod);
         if (idDetectado && i18n[langKey] && i18n[langKey][idDetectado]) {
             return i18n[langKey][idDetectado];
         }
-        return prod.nombre || '';
+        return prod.nombre;
     }
 
     function normalizarClaveProducto(str) {
         return (str || '').toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\s+/g, ' ').trim();
     }
 
+    /* --- DEDUPLICACIÓN AUTOMÁTICA UNIFICADA --- */
     function deduplicarHabitualesGlobal(mapaHab) {
         if (!mapaHab || typeof mapaHab !== 'object') return frecuentesBase;
         const limpio = {};
@@ -1678,35 +1661,6 @@
             }
         });
         return Array.from(vistos.values());
-    }
-
-    function normalizarHistorialCompras(lista) {
-        if (!Array.isArray(lista)) return [];
-        return lista.filter(c => c && typeof c === 'object').map((c, idx) => {
-            const prodsRaw = Array.isArray(c.productos) ? c.productos : (Array.isArray(c.items) ? c.items : []);
-            const prodsLimpios = prodsRaw.filter(p => p && typeof p === 'object').map(p => {
-                const udsNum = parseInt(p.unidades || p.cantidad) || 1;
-                const pUnitNum = parseFloat(p.precioUnitario !== undefined ? p.precioUnitario : p.precio) || 0;
-                const totProd = parseFloat(p.total);
-                return {
-                    ...p,
-                    nombre: p.nombre || 'Producto',
-                    unidades: udsNum,
-                    precioUnitario: pUnitNum,
-                    total: !isNaN(totProd) ? totProd : (udsNum * pUnitNum)
-                };
-            });
-            const totalCompra = parseFloat(c.total);
-            const sumaCalculada = prodsLimpios.reduce((acc, p) => acc + (parseFloat(p.total) || 0), 0);
-            return {
-                ...c,
-                id: c.id || (Date.now() + idx),
-                fecha: c.fecha || '',
-                supermercado: c.supermercado || 'Supermercado',
-                total: !isNaN(totalCompra) ? totalCompra : sumaCalculada,
-                productos: prodsLimpios
-            };
-        });
     }
 
     let habituales = frecuentesBase;
@@ -2300,6 +2254,23 @@
         mostrarToast(`✏️ ${obtenerNombreProducto(item)} (${pNum.toFixed(2)}€)`, 'info');
     }
 
+    function cambiarUnidadesCarro(id, delta) {
+        const item = carroActual.find(p => p.id === id);
+        if (!item) return;
+
+        const nuevasUds = (parseInt(item.unidades) || 1) + delta;
+        if (nuevasUds <= 0) {
+            eliminarDelCarro(id);
+            return;
+        }
+        item.unidades = nuevasUds;
+        item.total = item.unidades * (parseFloat(item.precioUnitario) || 0);
+        actualizar();
+        renderDesglose();
+        if (categoriaActiva) renderFrecuentes();
+        if (navigator.vibrate) navigator.vibrate(25);
+    }
+
     function toggleCogido(id) {
         const item = carroActual.find(p => p.id === id);
         if (item) {
@@ -2326,6 +2297,16 @@
         if (categoriaActiva) renderFrecuentes();
     }
 
+    function vaciarCarroCompleto() {
+        if (carroActual.length === 0) return;
+        carroActual = [];
+        actualizar();
+        renderDesglose();
+        if (categoriaActiva) renderFrecuentes();
+        cerrarModal('modal-desglose');
+        mostrarToast("🗑️", 'info');
+    }
+
     function resetSelectorUds() {
         document.querySelectorAll('.u-btn').forEach(b => b.classList.remove('active'));
         const u1Btns = document.querySelectorAll('.u-btn');
@@ -2342,7 +2323,12 @@
             guardarDatosDB('carro_temp', carroActual);
         }
 
-        const textoLimite = `${t.budget_limit_label.replace(' (€):', '') || 'Límite'}: ${limitePresupuesto.toFixed(2)}€`;
+        const diferencia = limitePresupuesto - total;
+        const estadoSaldo = diferencia >= 0
+            ? `${t.remaining_lbl || 'Quedan'}: ${diferencia.toFixed(2)}€`
+            : `⚠️ ${t.exceeded_lbl || 'Excedido'}: +${Math.abs(diferencia).toFixed(2)}€`;
+
+        const textoLimite = `${t.budget_limit_label.replace(' (€):', '') || 'Límite'}: ${limitePresupuesto.toFixed(2)}€ · ${estadoSaldo}`;
         document.getElementById('total').innerText = total.toFixed(2) + '€';
         document.getElementById('status').innerText = textoLimite;
         const stLand = document.getElementById('status-landscape');
@@ -2354,10 +2340,9 @@
         barra.style.background = porc > 90 ? "var(--rojo)" : (porc > 70 ? "#f1c40f" : "var(--verde)");
         
         const hDiv = document.getElementById('hist-list');
-        if (historialCompras && historialCompras.length > 0) {
+        if (historialCompras.length > 0) {
             const ultima = historialCompras[0];
-            const totalUltima = parseFloat(ultima.total) || 0;
-            hDiv.innerHTML = `<b>🛒 ${t.last_purchase_lbl || 'Última compra'} (${ultima.supermercado || 'Súper'} - ${ultima.fecha || ''}):</b> ${totalUltima.toFixed(2)}€ <i>(${t.tap_view_list || 'Toca para ver la lista'})</i>`;
+            hDiv.innerHTML = `<b>🛒 ${t.last_purchase_lbl || 'Última compra'} (${ultima.supermercado || 'Súper'} - ${ultima.fecha}):</b> ${ultima.total.toFixed(2)}€ <i>(${t.tap_view_list || 'Toca para ver la lista'})</i>`;
         } else {
             hDiv.innerHTML = `<b>${t.last_purchase_lbl || 'Última compra'}:</b> ${t.no_recent_purchases || 'Sin compras recientes guardadas.'}`;
         }
@@ -2400,12 +2385,11 @@
         const anioActual = new Date().getFullYear();
         let totalMes = 0;
         historialCompras.forEach(c => {
-            if (!c || !c.fecha) return;
-            const partes = String(c.fecha).split('/');
+            const partes = c.fecha.split('/');
             if(partes.length >= 3) {
                 let anio = parseInt(partes[2].length === 2 ? '20' + partes[2] : partes[2]);
                 let mes = parseInt(partes[1]) - 1;
-                if(mes === mesActual && anio === anioActual) totalMes += (parseFloat(c.total) || 0);
+                if(mes === mesActual && anio === anioActual) totalMes += c.total;
             }
         });
         const el = document.getElementById('resumen-gasto-mes');
@@ -2416,6 +2400,7 @@
         return str.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim();
     }
 
+    /* --- BUSCADOR INTELIGENTE SIN SATURACIÓN --- */
     function filtrarProductos() {
         const rawTxt = document.getElementById('buscador').value;
         const txt = normalizarTextoBusqueda(rawTxt);
@@ -2521,6 +2506,7 @@
         abrirModal('modal-cat');
     }
 
+    /* --- INDICADOR SUTIL DE CANTIDAD, SUPERMERCADO Y BOTÓN MOVER CATEGORÍA --- */
     function renderFrecuentes() {
         const cont = document.getElementById('lista-frecuentes');
         const listaCompleta = habituales[categoriaActiva] || [];
@@ -3016,16 +3002,13 @@
         }
         let text = `🛒 *SuperMart*\n`;
         carroActual.forEach(p => {
-            text += `• ${obtenerNombreProducto(p)} (${p.unidades}x ${(parseFloat(p.precioUnitario) || 0).toFixed(2)}€) = ${(parseFloat(p.total) || 0).toFixed(2)}€\n`;
+            text += `• ${obtenerNombreProducto(p)} (${p.unidades}x ${p.precioUnitario.toFixed(2)}€) = ${p.total.toFixed(2)}€\n`;
         });
         text += `*TOTAL: ${calcularTotal().toFixed(2)}€*`;
         window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(text)}`, '_blank');
     }
 
     function abrirModal(id) {
-        const elModal = document.getElementById(id);
-        if (!elModal) return;
-
         if(id === 'modal-pagar') {
             if(calcularTotal() === 0) {
                 mostrarToast("⚠️ " + (t.cart_empty_msg || "Cart is empty"), 'info');
@@ -3037,23 +3020,19 @@
                     `<button class="btn-mini" style="font-size:12px;" onclick="document.getElementById('input-supermercado').value='${s.replace(/'/g, "\\'")}'">${s}</button>`
                 ).join('');
             }
-            elModal.classList.add('active');
+            document.getElementById(id).classList.add('active');
             detectarSupermercadoAlPagar();
             return;
         }
         if(id === 'modal-desglose') renderDesglose();
-        if(id === 'modal-historial') {
-            elModal.classList.add('active');
-            renderHistorialDetallado();
-            return;
-        }
+        if(id === 'modal-historial') renderHistorialDetallado();
         if(id === 'modal-ajustes') {
             renderListaSupersAjustes();
             document.getElementById('input-limite').value = limitePresupuesto;
             const uidInput = document.getElementById('clave-uid-display');
             if(uidInput) uidInput.value = localStorage.getItem('supermart_uid') || '';
         }
-        elModal.classList.add('active');
+        document.getElementById(id).classList.add('active');
     }
 
     function confirmarTutorial() {
@@ -3070,12 +3049,9 @@
         abrirModal('modal-historial');
     }
 
-    function cerrarModal(id) {
-        const elModal = document.getElementById(id);
-        if (elModal) elModal.classList.remove('active');
-    }
+    function cerrarModal(id) { document.getElementById(id).classList.remove('active'); }
 
-    /* --- CARRO AGRUPADO POR CATEGORÍAS (LAS COMPLETADAS BAJAN AUTOMÁTICAMENTE AL FINAL) --- */
+    /* --- CARRO AGRUPADO POR CATEGORÍAS CON CONTROLES +/- --- */
     function renderDesglose() {
         const cont = document.getElementById('lista-carro');
         if(carroActual.length === 0) { 
@@ -3123,22 +3099,25 @@
 
             const itemsHtml = itemsCat.map(item => `
                 <div class="item-carro ${item.cogido ? 'completado' : ''}">
-                    <div style="display:flex; align-items:center; flex:1; cursor:pointer;" onclick="irACategoriaDesdeCarro('${item.categoria}')">
+                    <div style="display:flex; align-items:center; flex:1; min-width:0; cursor:pointer;" onclick="irACategoriaDesdeCarro('${item.categoria}')">
                         <button class="btn-check-carro ${item.cogido ? 'activo' : ''}" onclick="event.stopPropagation(); toggleCogido(${item.id});">
                             ${item.cogido ? '✓' : '◯'}
                         </button>
-                        <div>
-                            <strong>${obtenerNombreProducto(item)}</strong> <small>(${item.unidades}x)</small><br>
-                            <div style="display:flex; align-items:center; gap:4px; margin-top:2px;" onclick="event.stopPropagation();">
+                        <div style="min-width:0; flex:1;">
+                            <strong>${obtenerNombreProducto(item)}</strong><br>
+                            <div style="display:flex; align-items:center; gap:5px; margin-top:3px; flex-wrap:wrap;" onclick="event.stopPropagation();">
+                                <button class="btn-qty-carro" onclick="cambiarUnidadesCarro(${item.id}, -1)">-</button>
+                                <span style="font-size:12px; font-weight:bold; min-width:22px; text-align:center;">${item.unidades}x</span>
+                                <button class="btn-qty-carro" onclick="cambiarUnidadesCarro(${item.id}, 1)">+</button>
                                 <input type="number" step="0.01" value="${item.precioUnitario > 0 ? parseFloat(item.precioUnitario).toFixed(2) : '0.00'}" 
                                     onchange="editarPrecioDirectoCarro(${item.id}, this.value)" 
-                                    style="width:65px; padding:2px 4px; border-radius:6px; border:1px solid #ccc; font-weight:bold; font-size:13px; color:var(--azul);">
+                                    style="width:58px; padding:2px 4px; border-radius:6px; border:1px solid #ccc; font-weight:bold; font-size:12px; color:var(--azul);">
                                 <span style="font-size:12px; font-weight:bold;">€</span>
                             </div>
                         </div>
                     </div>
-                    <div style="display:flex; align-items:center; gap:8px;">
-                        <span style="color:var(--azul); font-weight:bold; font-size:14px;">${(parseFloat(item.total) || 0).toFixed(2)}€</span>
+                    <div style="display:flex; align-items:center; gap:6px; flex-shrink:0;">
+                        <span style="color:var(--azul); font-weight:bold; font-size:14px;">${item.total.toFixed(2)}€</span>
                         <button class="btn-mini" style="background:var(--rojo); color:white;" onclick="eliminarDelCarro(${item.id})">🗑️</button>
                     </div>
                 </div>
@@ -3165,80 +3144,48 @@
 
     function renderHistorialDetallado() {
         const cont = document.getElementById('lista-historial-detallado');
-        if (!cont) return;
-
-        historialCompras = normalizarHistorialCompras(historialCompras);
-
-        if (!historialCompras || historialCompras.length === 0) {
-            cont.innerHTML = `<p style='text-align:center;'>${t.no_saved_history || 'No hay compras guardadas en el historial.'}</p>`;
-            return;
-        }
-
-        cont.innerHTML = historialCompras.map((c, i) => {
-            const listaProds = Array.isArray(c.productos) ? c.productos : [];
-            const totalCompra = parseFloat(c.total) || 0;
-            const prodsHtml = listaProds.length > 0
-                ? listaProds.map(p => {
-                    const pUnit = parseFloat(p.precioUnitario) || 0;
-                    const totProd = parseFloat(p.total) || 0;
-                    return `<div style="display:flex; justify-content:space-between; margin-bottom:4px;"><span>${obtenerNombreProducto(p)} (${p.unidades}x ${pUnit.toFixed(2)}€)</span><span>${totProd.toFixed(2)}€</span></div>`;
-                }).join('')
-                : `<div style="color:gray; font-size:12px;">Sin desglose de artículos</div>`;
+        if(historialCompras.length === 0) { cont.innerHTML = `<p style='text-align:center;'>${t.no_saved_history || 'No saved purchases in history.'}</p>`; return; }
+        cont.innerHTML = historialCompras.map((compra, index) => {
+            let textoWp = `🛒 *${compra.supermercado || 'SuperMart'}* (${compra.fecha})\n`;
+            compra.productos.forEach(p => { textoWp += `• ${obtenerNombreProducto(p)} (${p.unidades}x ${p.precioUnitario.toFixed(2)}€) = ${p.total.toFixed(2)}€\n`; });
+            textoWp += `*TOTAL: ${compra.total.toFixed(2)}€*`;
+            const urlWp = `https://api.whatsapp.com/send?text=${encodeURIComponent(textoWp)}`;
 
             return `
-                <div class="tarjeta-compra-guardada">
-                    <div class="tarjeta-compra-header" onclick="toggleDetalleCompra(${i})">
-                        <span>🏪 ${c.supermercado || 'Supermercado'} (${c.fecha || ''})</span>
-                        <span>${totalCompra.toFixed(2)}€ ▼</span>
-                    </div>
-                    <div class="tarjeta-compra-detalle" id="det-compra-${i}" style="display:${i === 0 ? 'block' : 'none'};">
-                        ${prodsHtml}
-                        <div style="display:flex; gap:6px; margin-top:8px;">
-                            <button class="btn-mini" style="background:var(--azul); color:white; flex:1;" onclick="reutilizarCompra(${i})">🔄 ${t.btn_reorder || 'Volver a comprar'}</button>
-                            <button class="btn-mini" style="background:#25D366; color:white;" onclick="compartirWhatsApp(${i})" title="WhatsApp"><i class="fab fa-whatsapp"></i></button>
-                            <button class="btn-mini" style="background:var(--rojo); color:white;" onclick="borrarCompraGuardada(${i})">🗑️</button>
-                        </div>
+            <div class="tarjeta-compra-guardada">
+                <div class="tarjeta-compra-header" onclick="toggleDetalleCompra(${index})">
+                    <span>🏪 ${compra.supermercado || 'Supermercado'} <br><small style="color:var(--gris);">${compra.fecha}</small></span>
+                    <span style="color:var(--azul)">${compra.total.toFixed(2)}€ <i class="fas fa-chevron-down"></i></span>
+                </div>
+                <div class="tarjeta-compra-detalle" id="detalle-${index}" style="display:none;">
+                    ${compra.productos.map(p => `<div style="display:flex; justify-content:space-between; margin-bottom:4px;"><span>• ${obtenerNombreProducto(p)} (${p.unidades}x)</span><span>${p.total.toFixed(2)}€</span></div>`).join('')}
+                    <div style="display:flex; gap:6px; margin-top:10px;">
+                        <button class="btn-mini" style="flex:1; background:var(--azul); color:white;" onclick="repetirCompra(${index})"><i class="fas fa-redo"></i> ${t.btn_reorder || 'Reorder'}</button>
+                        <a href="${urlWp}" target="_blank" class="btn-mini" style="background:#25D366; color:white; text-decoration:none; display:flex; align-items:center;"><i class="fab fa-whatsapp"></i></a>
+                        <button class="btn-mini" style="background:var(--rojo); color:white;" onclick="eliminarCompraHistorial(${index})"><i class="fas fa-trash"></i></button>
                     </div>
                 </div>
-            `;
-        }).join('');
+            </div>
+        `}).join('');
     }
 
-    function toggleDetalleCompra(i) {
-        const el = document.getElementById('det-compra-' + i);
-        if (el) el.style.display = el.style.display === 'none' ? 'block' : 'none';
+    function toggleDetalleCompra(index) {
+        const div = document.getElementById('detalle-' + index);
+        div.style.display = div.style.display === 'none' ? 'block' : 'none';
     }
 
-    function reutilizarCompra(i) {
-        const compra = historialCompras[i];
-        if (!compra || !Array.isArray(compra.productos)) return;
-        compra.productos.forEach(p => { 
-            carroActual.push({ 
-                ...p, 
-                id: Date.now() + Math.random(), 
-                cogido: false,
-                unidades: parseInt(p.unidades) || 1,
-                precioUnitario: parseFloat(p.precioUnitario) || 0,
-                total: parseFloat(p.total) || 0
-            }); 
+    function repetirCompra(index) {
+        const compra = historialCompras[index];
+        compra.productos.forEach(p => {
+            carroActual.push({ ...p, id: Date.now() + Math.random(), cogido: false });
         });
         carroActual = deduplicarCarroActual(carroActual);
-        cerrarModal('modal-historial');
         actualizar();
-        mostrarToast(`🛒 +${compra.productos.length}`, 'exito');
+        cerrarModal('modal-historial');
     }
 
-    function compartirWhatsApp(i) {
-        const c = historialCompras[i];
-        if (!c) return;
-        let text = `🛒 *SuperMart* - ${c.supermercado || ''} (${c.fecha || ''})\n`;
-        (c.productos || []).forEach(p => { text += `• ${obtenerNombreProducto(p)} (${p.unidades}x) = ${(parseFloat(p.total) || 0).toFixed(2)}€\n`; });
-        text += `*TOTAL: ${(parseFloat(c.total) || 0).toFixed(2)}€*`;
-        window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(text)}`, '_blank');
-    }
-
-    function borrarCompraGuardada(i) {
-        historialCompras.splice(i, 1);
+    function eliminarCompraHistorial(index) {
+        historialCompras.splice(index, 1);
         guardarDatosDB('compras_detalladas_v150', historialCompras);
         renderHistorialDetallado();
         actualizar();
@@ -3246,7 +3193,7 @@
 
     function guardarLimite() {
         const val = parseFloat(document.getElementById('input-limite').value);
-        if(val > 0) {
+        if(!isNaN(val) && val > 0) {
             limitePresupuesto = val;
             guardarDatosDB('limite_v110', limitePresupuesto);
             actualizar();
@@ -3258,149 +3205,140 @@
         historialCompras = [];
         guardarDatosDB('compras_detalladas_v150', historialCompras);
         actualizar();
+        renderHistorialDetallado();
         cerrarModal('modal-ajustes');
+        mostrarToast("🗑️", 'info');
     }
 
     function copiarClaveUID() {
         const uid = localStorage.getItem('supermart_uid');
-        if (uid && navigator.clipboard) {
-            navigator.clipboard.writeText(uid);
-            mostrarToast("📋 OK", 'info');
+        if(uid) {
+            navigator.clipboard.writeText(uid).then(() => {
+                mostrarToast("📋 ✓", 'exito');
+            }).catch(() => {
+                document.getElementById('clave-uid-display').select();
+                document.execCommand('copy');
+                mostrarToast("📋 ✓", 'exito');
+            });
         }
     }
 
     function abrirModalVincular() {
         cerrarModal('modal-ajustes');
-        document.getElementById('input-clave-vincular').value = '';
         abrirModal('modal-vincular');
     }
 
-    async function ejecutarVinculacion() {
+    function ejecutarVinculacion() {
         const nuevaClave = document.getElementById('input-clave-vincular').value.trim();
-        if (nuevaClave.startsWith('usr_') && nuevaClave.length > 10) {
-            localStorage.removeItem('habituales_v130');
-            localStorage.removeItem('carro_temp');
-            localStorage.removeItem('compras_detalladas_v150');
-            localStorage.removeItem('limite_v110');
-            localStorage.removeItem('modo_pasillos_v270');
-
-            if (db) {
-                const tx = db.transaction('app_data', 'readwrite');
-                tx.objectStore('app_data').clear();
-            }
-
-            localStorage.setItem('supermart_uid', nuevaClave);
-            localStorage.setItem('supermart_vinculando', 'true');
-            mostrarToast("🔗 OK...", 'exito');
-            setTimeout(() => { location.reload(); }, 600);
-        } else {
+        if(!nuevaClave || !nuevaClave.startsWith('usr_')) {
             mostrarToast("⚠️ usr_...", 'info');
+            return;
+        }
+        localStorage.setItem('supermart_uid', nuevaClave);
+        localStorage.setItem('supermart_vinculando', 'true');
+        localStorage.removeItem('habituales_v130');
+        localStorage.removeItem('carro_temp');
+        localStorage.removeItem('compras_detalladas_v150');
+        localStorage.removeItem('supermercados_v330');
+        localStorage.removeItem('ubicaciones_supers_v340');
+        localStorage.removeItem('limite_v110');
+        localStorage.removeItem('modo_pasillos_v270');
+        if (db) {
+            const tx = db.transaction('app_data', 'readwrite');
+            tx.objectStore('app_data').clear();
+            tx.oncomplete = () => window.location.reload();
+        } else {
+            window.location.reload();
         }
     }
 
     function desvincularDispositivo() {
-        localStorage.removeItem('habituales_v130');
-        localStorage.removeItem('carro_temp');
-        localStorage.removeItem('compras_detalladas_v150');
-        localStorage.removeItem('limite_v110');
-        localStorage.removeItem('modo_pasillos_v270');
+        const nuevaClavePropia = 'usr_' + Math.random().toString(36).substr(2, 9) + Date.now().toString(36);
+        localStorage.setItem('supermart_uid', nuevaClavePropia);
         localStorage.removeItem('supermart_vinculando');
-
-        if (db) {
-            const tx = db.transaction('app_data', 'readwrite');
-            tx.objectStore('app_data').clear();
-        }
-
-        const nuevoId = 'usr_' + Math.random().toString(36).substr(2, 9) + Date.now().toString(36);
-        localStorage.setItem('supermart_uid', nuevoId);
-        mostrarToast("🔓 OK", 'info');
-        setTimeout(() => { location.reload(); }, 600);
+        mostrarToast("🔓 ✓", 'info');
+        setTimeout(() => window.location.reload(), 900);
     }
 
-    window.addEventListener('DOMContentLoaded', async () => {
-        aplicarTraducciones();
-
+    window.onload = async function() {
         try {
             await iniciarIndexedDB();
-            const savedHab = await obtenerDatoDB('habituales_v130');
-            const savedLim = await obtenerDatoDB('limite_v110');
-            const savedCar = await obtenerDatoDB('carro_temp');
-            const savedHis = await obtenerDatoDB('compras_detalladas_v150');
-            const savedPasillos = await obtenerDatoDB('modo_pasillos_v270');
-            const savedSupers = await obtenerDatoDB('supermercados_v330');
-            const savedTarjetas = await obtenerDatoDB('tarjetas_supers_v330');
-            const savedUbicaciones = await obtenerDatoDB('ubicaciones_supers_v340');
-            const tutorialVistoDB = await obtenerDatoDB('tutorial_visto');
-
-            if (savedHab) {
-                habituales = deduplicarHabitualesGlobal(savedHab);
-            } else if (localStorage.getItem('habituales_v130')) {
-                habituales = deduplicarHabitualesGlobal(JSON.parse(localStorage.getItem('habituales_v130')));
+            
+            let habDB = await obtenerDatoDB('habituales_v130');
+            if(!habDB && localStorage.getItem('habituales_v130')) habDB = JSON.parse(localStorage.getItem('habituales_v130'));
+            
+            if (habDB && Object.keys(habDB).length > 0) {
+                habituales = deduplicarHabitualesGlobal(habDB);
+                guardarSoloLocalDB('habituales_v130', habituales);
             } else {
-                habituales = deduplicarHabitualesGlobal(frecuentesBase);
-            }
-            guardarSoloLocalDB('habituales_v130', habituales);
-
-            if (savedLim) limitePresupuesto = parseFloat(savedLim);
-            else if (localStorage.getItem('limite_v110')) limitePresupuesto = parseFloat(localStorage.getItem('limite_v110'));
-
-            if (savedCar) {
-                carroActual = deduplicarCarroActual(savedCar);
-            } else if (localStorage.getItem('carro_temp')) {
-                carroActual = deduplicarCarroActual(JSON.parse(localStorage.getItem('carro_temp')));
-            }
-            guardarSoloLocalDB('carro_temp', carroActual);
-
-            if (savedHis) {
-                historialCompras = normalizarHistorialCompras(savedHis);
-            } else if (localStorage.getItem('compras_detalladas_v150')) {
-                historialCompras = normalizarHistorialCompras(JSON.parse(localStorage.getItem('compras_detalladas_v150')));
+                habituales = frecuentesBase;
             }
 
-            if (savedPasillos !== null && savedPasillos !== undefined) {
-                modoPasillos = Boolean(savedPasillos);
-            } else if (localStorage.getItem('modo_pasillos_v270')) {
-                modoPasillos = (localStorage.getItem('modo_pasillos_v270') === 'true');
+            let supersDB = await obtenerDatoDB('supermercados_v330');
+            if(!supersDB && localStorage.getItem('supermercados_v330')) supersDB = JSON.parse(localStorage.getItem('supermercados_v330'));
+            if (supersDB && Array.isArray(supersDB) && supersDB.length > 0) {
+                misSupermercados = supersDB;
             }
-
-            if (savedSupers && Array.isArray(savedSupers)) {
-                misSupermercados = savedSupers;
-            } else if (localStorage.getItem('supermercados_v330')) {
-                misSupermercados = JSON.parse(localStorage.getItem('supermercados_v330'));
-            }
-
-            if (savedTarjetas && typeof savedTarjetas === 'object') {
-                tarjetasSupermercados = savedTarjetas;
-            } else if (localStorage.getItem('tarjetas_supers_v330')) {
-                tarjetasSupermercados = JSON.parse(localStorage.getItem('tarjetas_supers_v330'));
-            }
-
-            if (savedUbicaciones && typeof savedUbicaciones === 'object') {
-                ubicacionesSupermercados = savedUbicaciones;
-            } else if (localStorage.getItem('ubicaciones_supers_v340')) {
-                ubicacionesSupermercados = JSON.parse(localStorage.getItem('ubicaciones_supers_v340'));
-            }
-
             renderBarraSupermercados();
 
-            if (!tutorialVistoDB && localStorage.getItem('tutorial_visto') !== 'true') {
+            let tarjetasDB = await obtenerDatoDB('tarjetas_supers_v330');
+            if(!tarjetasDB && localStorage.getItem('tarjetas_supers_v330')) tarjetasDB = JSON.parse(localStorage.getItem('tarjetas_supers_v330'));
+            if (tarjetasDB && typeof tarjetasDB === 'object') {
+                tarjetasSupermercados = tarjetasDB;
+                renderBarraSupermercados();
+            }
+
+            let ubicacionesDB = await obtenerDatoDB('ubicaciones_supers_v340');
+            if(!ubicacionesDB && localStorage.getItem('ubicaciones_supers_v340')) ubicacionesDB = JSON.parse(localStorage.getItem('ubicaciones_supers_v340'));
+            if (ubicacionesDB && typeof ubicacionesDB === 'object') {
+                ubicacionesSupermercados = ubicacionesDB;
+            }
+
+            let limDB = await obtenerDatoDB('limite_v110');
+            if(!limDB && localStorage.getItem('limite_v110')) limDB = parseFloat(localStorage.getItem('limite_v110'));
+            if(limDB) limitePresupuesto = limDB;
+
+            let pasDB = await obtenerDatoDB('modo_pasillos_v270');
+            if (pasDB === null && localStorage.getItem('modo_pasillos_v270') !== null) {
+                pasDB = localStorage.getItem('modo_pasillos_v270') === 'true';
+            }
+            if (pasDB !== null) modoPasillos = pasDB;
+
+            let carDB = await obtenerDatoDB('carro_temp');
+            if(!carDB && localStorage.getItem('carro_temp')) carDB = JSON.parse(localStorage.getItem('carro_temp'));
+            if(carDB) {
+                carroActual = deduplicarCarroActual(carDB);
+                guardarSoloLocalDB('carro_temp', carroActual);
+            }
+
+            let histDB = await obtenerDatoDB('compras_detalladas_v150');
+            if(!histDB && localStorage.getItem('compras_detalladas_v150')) histDB = JSON.parse(localStorage.getItem('compras_detalladas_v150'));
+            if(histDB) historialCompras = histDB;
+
+            if (window.restaurarNube) { window.restaurarNube(); }
+
+            let tutVisto = localStorage.getItem('tutorial_visto');
+            if (!tutVisto) {
+                const tutDB = await obtenerDatoDB('tutorial_visto');
+                if (tutDB) {
+                    tutVisto = 'true';
+                    localStorage.setItem('tutorial_visto', 'true');
+                }
+            }
+
+            aplicarTraducciones();
+            aplicarModoVista();
+
+            if (!tutVisto) {
                 abrirModal('modal-tutorial');
             }
-
-            aplicarModoVista();
-            if (window.restaurarNube) { window.restaurarNube(); }
         } catch (err) {
             console.error(err);
+            aplicarTraducciones();
             renderBarraSupermercados();
-            aplicarModoVista();
+            actualizar(true);
         }
-    });
-
-    if ('serviceWorker' in navigator) {
-        window.addEventListener('load', () => {
-            navigator.serviceWorker.register('./sw.js?v=3.4.3').catch(err => console.log('SW:', err));
-        });
-    }
+    };
 </script>
 </body>
 </html>
